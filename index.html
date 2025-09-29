@@ -15,9 +15,11 @@
 
 <body>
    <main class="page">
-      <!-- HERO -->
       <section class="hero" id="hero">
-         <img class="hero__logo" src="assets/unlock-commerce-blanco.svg" alt="Unlock Commerce" />
+         <div class="hero__topbar">
+            <img class="hero__logo" src="assets/unlock-commerce-blanco.svg" alt="Unlock Commerce" />
+         </div>
+
          <h1 class="hero__title">
             Let's Meet at <span>SuiteWorld!</span>
          </h1>
@@ -26,19 +28,18 @@
             <span>Caesars Forum, Las Vegas.</span>
          </p>
 
-         <button class="button hero__button" data-track="book-meeting">
-            Book a meeting
-         </button>
+         <a href="https://meetings.hubspot.com/santiagojuan/suiteworld-2025?uuid=5ef5d3ee-f078-4100-8761-f870bc5de30a"
+            class="button hero__button" data-track="book-meeting" target="_blank" rel="noopener noreferrer">
+            Book a Meeting
+         </a>
       </section>
 
-      <!-- TEAM -->
       <section class="team" id="team" data-observe>
          <div class="section-heading">
             Our Team at <br><span>SuiteWorld</span>
          </div>
          <div class="team__cards">
 
-            <!-- Card Santiago -->
             <a href="https://www.linkedin.com/in/santiagojuan1/" target="_blank" rel="noopener noreferrer"
                class="team-card-link">
                <article class="team-card">
@@ -55,7 +56,6 @@
                </article>
             </a>
 
-            <!-- Card Mathias -->
             <a href="https://www.linkedin.com/in/mathias-barreto/" target="_blank" rel="noopener noreferrer"
                class="team-card-link">
                <article class="team-card">
@@ -85,9 +85,6 @@
          </a>
       </section>
 
-      <hr class="section-divider">
-
-      <!-- WORK -->
       <section class="work" id="work">
          <div class="section-heading">
             See Our AI Work <br><span>in Action</span>
@@ -133,19 +130,16 @@
          </article>
       </section>
 
-      <!-- FOOTER -->
       <footer class="site-footer" id="footer" data-observe>
          <div class="footer__brand">
             <img src="assets/unlock-commerce-negro.svg" alt="Unlock Commerce" class="footer__logo" loading="lazy" />
          </div>
          <div class="footer__partners">
-            <img src="assets/oracle-netsuite-2.png"
-               srcset="assets/oracle-netsuite-2.png 1x, assets/oracle-netsuite-2@2x.png 2x"
+            <img class="footer__partner-logo" src="assets/Logo Oracle Alliance.png"
                alt="Oracle NetSuite Alliance Partner" loading="lazy" />
-            <img src="assets/oracle-netsuite.png"
-               srcset="assets/oracle-netsuite.png 1x, assets/oracle-netsuite@2x.png 2x"
+            <img class="footer__partner-logo" src="assets/Logo oracle Suitecloud.png"
                alt="Oracle NetSuite SuiteCloud Developer Network" loading="lazy" />
-            <img src="assets/shopify.png" srcset="assets/shopify.png 1x, assets/shopify@2x.png 2x"
+            <img class="footer__partner-logo" src="assets/Logo Shopify Partners.png"
                alt="Shopify Plus Partner" loading="lazy" />
          </div>
       </footer>
